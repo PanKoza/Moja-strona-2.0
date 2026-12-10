@@ -98,15 +98,50 @@ const portfolioData = [
     image: '/portfolio/pizza-friends.webp',
   },
   {
-    slug: 'goat-casino',
-    title: 'Goat Casino',
-    url: 'https://goatcasino.onrender.com/',
-    category: 'Aplikacje',
-    tag: 'Aplikacja webowa',
+    slug: 'imbiss-wschowa',
+    title: 'Imbiss Wschowa',
+    url: 'https://imbiss-wschowa.vercel.app/',
+    category: 'Strony WWW',
+    tag: 'Strona restauracji',
+    location: 'Wschowa',
     description:
-      'Projekt demonstracyjny: aplikacja rozrywkowa z logiką gier, animacjami i autoryzacją użytkowników. Pokazuje możliwości zaawansowanego front-endu.',
-    tech: ['React', 'Node.js', 'Animacje'],
-    image: '/portfolio/goat-casino.webp',
+      'Strona lokalu z kebabem i burgerami: menu online z filtrami kategorii, godziny otwarcia, mapa dojazdu i wyraźny przycisk „Wyznacz trasę”.',
+    tech: ['React', 'Menu online', 'SEO lokalny'],
+    image: '/portfolio/imbiss-wschowa.webp',
+  },
+  {
+    slug: 'intersale',
+    title: 'Intersale',
+    url: 'https://www.intersaledecor.de/',
+    category: 'Strony WWW',
+    tag: 'Strona firmowa B2B',
+    location: 'Nowa Ruda',
+    description:
+      'Dwujęzyczna (PL/DE) strona producenta kokard, opakowań prezentowych i akcesoriów dekoracyjnych dla biznesu. Elegancka oprawa i prosta ścieżka do zapytania ofertowego.',
+    tech: ['React', 'PL / DE', 'SEO'],
+    image: '/portfolio/intersale.webp',
+  },
+  {
+    slug: 'estoreepic',
+    title: 'E-Storeepic',
+    url: 'https://www.estoreepic.pl/',
+    category: 'Sklepy',
+    tag: 'Sklep internetowy',
+    description:
+      'Sklep z akcesoriami dla psów i kotów: transportery materiałowe i legowiska premium. Wybór koloru i rozmiaru, koszyk, poradnik kupującego i darmowa dostawa od 199 zł.',
+    tech: ['React', 'E-commerce', 'RWD'],
+    image: '/portfolio/estoreepic.webp',
+  },
+  {
+    slug: 'dish-flow',
+    title: 'DishFlow',
+    url: 'https://dish-flow-three.vercel.app/',
+    category: 'Aplikacje',
+    tag: 'System POS / aplikacja',
+    description:
+      'System POS + KDS dla restauracji: kelner nabija zamówienie, kuchnia widzi je od razu na ekranie, a klient dostaje numerek. Do tego TV menu, analizy i role pracowników.',
+    tech: ['React', 'Real-time', 'SaaS'],
+    image: '/portfolio/dish-flow.webp',
   },
 ]
 
@@ -117,7 +152,7 @@ const SERVICE_PROJECT = {
   'pozycjonowanie-seo': 'pogrzeby-requiem',
   'aplikacje-webowe': 'meczomat',
   'branding-design': 'kd-active',
-  'wsparcie-techniczne': 'as-orzel',
+  'wsparcie-techniczne': 'intersale',
 }
 export const projectForService = (slug) => portfolioData.find((p) => p.slug === SERVICE_PROJECT[slug]) || portfolioData[0]
 
